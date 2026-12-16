@@ -28,13 +28,25 @@ files are left untouched.
 
 ## Install
 
+**Windows:** run `TC2VR-Setup.bat` from the release folder. It finds the game
+through Steam (registry and every library in `libraryfolders.vdf`), Ubisoft
+Connect or Epic, and copies `dinput8.dll` and `openxr_loader.dll` next to
+`TheCrew2.exe`. If it cannot find the game it asks you to drag the game
+folder onto the window; you can also drop the folder onto the `.bat` itself.
+Run it again to reinstall or uninstall. A `dinput8.dll` or
+`openxr_loader.dll` that another mod left in the game folder is kept as
+`<name>.tc2vr-original` and restored on uninstall.
+
+**By hand:**
+
 1. Copy `dinput8.dll` and `openxr_loader.dll` next to `TheCrew2.exe`.
 2. **Proton only:** set the Steam launch options to
    `WINEDLLOVERRIDES="dinput8=n,b" %command%` so Wine loads the mod instead of
    its own `dinput8`.
 3. Start the game with the headset connected and the OpenXR runtime running.
 
-To remove the mod, delete `dinput8.dll` and `openxr_loader.dll`.
+To remove the mod, delete `dinput8.dll`, `openxr_loader.dll` and
+`tc2vr.installed`.
 
 ## Using it
 
@@ -125,6 +137,12 @@ The output is `build/dinput8.dll`. OpenXR headers are vendored in
 `openxr_loader.dll` (Windows x64, from the OpenXR-SDK-Source releases),
 which the mod loads from the game folder. Without it, the mod falls back
 to loading the runtime named in the registry directly.
+
+A release folder holds `dinput8.dll`, `openxr_loader.dll` (taken unmodified
+from `OpenXR.Loader.<version>.nupkg`, `native/x64/release/bin/`), and
+everything in `installer/`: the setup script, the user README, the
+third-party notices and the license texts the loader's Apache-2.0 license
+requires, plus this project's `LICENSE` as `licenses/tc2vr-LICENSE.txt`.
 
 ## Source layout
 

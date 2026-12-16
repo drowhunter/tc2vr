@@ -1,0 +1,3 @@
+*.bat text eol=crlf
+installer/*.txt text eol=crlf
+installer/licenses/*.txt text eol=crlf
