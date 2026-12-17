@@ -1,0 +1,24 @@
+Third-party software shipped with tc2vr
+=======================================
+
+openxr_loader.dll
+-----------------
+The Khronos OpenXR loader for Windows (x64), version 1.1.65, unmodified, as
+released by The Khronos Group in OpenXR-SDK-Source (file
+OpenXR.Loader.1.1.65.nupkg, native\x64\release\bin\openxr_loader.dll):
+https://github.com/KhronosGroup/OpenXR-SDK-Source/releases/tag/release-1.1.65
+
+  Copyright (c) 2017-2026 The Khronos Group Inc.
+  Copyright (c) 2017-2019 Valve Corporation
+  Copyright (c) 2017-2019 LunarG, Inc.
+
+The loader source is offered under "Apache-2.0 OR MIT". tc2vr redistributes
+it under the Apache License, Version 2.0; the full text is in
+licenses\OpenXR-Loader-Apache-2.0.txt. The source code is available at the
+link above. The OpenXR-SDK-Source project has no NOTICE file.
+
+The loader includes JsonCpp 1.9.6
+  Copyright (c) 2007-2010 Baptiste Lepilleur and The JsonCpp Authors
+used under the MIT License; the full text is in licenses\jsoncpp-LICENSE.txt.
+
+tc2vr itself (dinput8.dll) is under the MIT License: licenses\tc2vr-LICENSE.txt.
